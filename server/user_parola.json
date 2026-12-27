@@ -1,0 +1,8 @@
+{
+  "spring": {
+    "datasource": {
+      "username": "proiect_bills",
+      "password": "1234"
+    }
+  }
+}
