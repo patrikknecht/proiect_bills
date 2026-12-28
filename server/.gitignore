@@ -12,7 +12,8 @@ target/
 .settings
 .springBeans
 .sts4-cache
-
+02_seed.sql
+user_parola.json
 ### IntelliJ IDEA ###
 .idea
 *.iws
